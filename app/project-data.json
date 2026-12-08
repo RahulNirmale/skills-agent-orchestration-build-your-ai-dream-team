@@ -1,0 +1,52 @@
+{
+  "projects": [
+    {
+      "name": "Community Hub",
+      "owner": "Mona Patel",
+      "status": "In progress",
+      "recentActivity": "Contributor guide refreshed yesterday",
+      "priority": "High",
+      "summary": "Make it easier for new contributors to find their first issue and feel at home in the community."
+    },
+    {
+      "name": "API Reliability",
+      "owner": "Jordan Lee",
+      "status": "On track",
+      "recentActivity": "Error budget review completed this week",
+      "priority": "Medium",
+      "summary": "Improve service resilience with clearer health signals and a practical plan for reducing recurring failures."
+    },
+    {
+      "name": "Design System",
+      "owner": "Avery Chen",
+      "status": "Planning",
+      "recentActivity": "Component feedback gathered from three teams",
+      "priority": "Medium",
+      "summary": "Bring shared UI patterns together so product teams can build consistent, accessible experiences faster."
+    },
+    {
+      "name": "Docs Refresh",
+      "owner": "Sam Rivera",
+      "status": "In progress",
+      "recentActivity": "Setup instructions updated for the latest release",
+      "priority": "Low",
+      "summary": "Keep essential documentation accurate, welcoming, and easy to follow for users at every experience level."
+    },
+    {
+      "name": "Release Readiness",
+      "owner": "Priya Nair",
+      "status": "At risk",
+      "recentActivity": "Two integration checks need an owner",
+      "priority": "High",
+      "summary": "Coordinate final checks across teams and surface any release blockers early enough to resolve them."
+    },
+    {
+      "name": "Accessibility Pass",
+      "owner": "Taylor Brooks",
+      "status": "On track",
+      "recentActivity": "Keyboard review started on core flows",
+      "priority": "Medium",
+      "summary": "Identify and address barriers in key journeys so more people can use the product with confidence."
+    }
+  ]
+}
