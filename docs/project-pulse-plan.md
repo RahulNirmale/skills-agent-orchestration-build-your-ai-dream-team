@@ -75,3 +75,4 @@ The Planner owns this plan only. The Designer will provide visual, information-h
 - The brief does not specify a project count or actual project names, owners, activity, and priorities; use representative sample projects unless Mona’s team supplies real data.
 - The brief requests a contributor-friendly summary but the required project fields do not name a `summary` property. Add a `summary` field unless the team prefers a different field name.
 - The repository does not specify a visual brand palette. The Designer should choose an accessible, restrained palette consistent with a contributor-facing dashboard.
+- 
